@@ -6,27 +6,27 @@
 export const APP_CONFIG = {
   // ========== INFORMACIÓN DEL PROYECTO ==========
   // Cambiar por el nombre de su proyecto o grupo
-  PROJECT_NAME: "Asistente Inteligente MISW4411",
+  PROJECT_NAME: "Asistente Inteligente Desarollo FTD",
   
   // Número del grupo (opcional)
-  GROUP_NUMBER: null, // Ejemplo: "Grupo 5" o null
+  GROUP_NUMBER: "Grupo 14", // Ejemplo: "Grupo 5" o null
   
   // Nombre(s) del/los estudiante(s) (opcional)
-  STUDENT_NAMES: null, // Ejemplo: "Seneca Uniandes - Aura Uniandes" o null
+  STUDENT_NAMES: "Edwin Cruz - Omar Pava", // Ejemplo: "Seneca Uniandes - Aura Uniandes" o null
   
   // ========== DESCRIPCIÓN ==========
-  DESCRIPTION: "Pregúntame sobre el curso o temas relacionados con Grandes Modelos de Lenguaje",
+  DESCRIPTION: "Pregúntame sobre proyectos de desarrollo de software y posibles soluciones a problemas en producción.",
   
   // ========== CONFIGURACIÓN DEL CHAT ==========
   // Mensaje inicial del bot
-  INITIAL_BOT_MESSAGE: "Hola 👋 Soy el **Asistente Inteligente MISW4411**. Pregúntame sobre el curso o temas relacionados con **Grandes Modelos de Lenguaje**.\n\n",
+  INITIAL_BOT_MESSAGE: "Hola 👋 Soy el **Asistente Inteligente Desarollo FTD**. Pregúntame sobre proyectos de desarrollo de software y posibles soluciones a problemas en producción.\n\n",
   
   // Placeholder del input
-  INPUT_PLACEHOLDER: "Escribe tu pregunta sobre el curso MISW4411...",
+  INPUT_PLACEHOLDER: "Escribe tu pregunta sobre el desarrollo de software aquí...",
   
   // ========== CONFIGURACIÓN DEL BACKEND ==========
   // URL del backend (los estudiantes cambiarán esto por su servidor)
-  BACKEND_URL: "http://127.0.0.1:8000",
+  BACKEND_URL: "http://104.197.32.113:8000",
   
   // Endpoint de la API
   API_ENDPOINT: "/api/v1/ask",
