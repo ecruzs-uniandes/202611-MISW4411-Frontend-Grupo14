@@ -26,7 +26,7 @@ export const APP_CONFIG = {
   
   // ========== CONFIGURACIÓN DEL BACKEND ==========
   // URL del backend (los estudiantes cambiarán esto por su servidor)
-  BACKEND_URL: "http://104.197.32.113:8000",
+  BACKEND_URL: "http://34.28.101.5:8000",
   
   // Endpoint de la API
   API_ENDPOINT: "/api/v1/ask",
